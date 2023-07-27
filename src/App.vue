@@ -2,7 +2,7 @@
 <div class="polaroid">
   <img alt="sujin logo" src="./assets/sujin.jpg">
   <div class="container">
-    <HubLayout msg="Sujin's First Web App"/>
+    <HubLayout msg="First Page for IIOT"/>
   </div>
 </div>
 </template>
